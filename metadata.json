@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Nexus AI Suite",
+  "description": "A world-class multi-modal AI creative platform powered by Gemini, featuring real-time voice, high-quality video generation, and image editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
